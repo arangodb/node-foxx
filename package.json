@@ -67,7 +67,7 @@
     "dedent": "^1.5.3",
     "error-stack-parser": "^2.1.4",
     "http-errors": "^2.0.0",
-    "joi": "^17.13.3",
+    "joi": "^18.2.1",
     "joi-to-json-schema": "^5.1.0",
     "lodash": "^4.17.21",
     "mime-types": "^2.1.35",
